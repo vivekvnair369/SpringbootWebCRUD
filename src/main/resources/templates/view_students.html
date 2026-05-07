@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+    <h2>Tab: Student List</h2>
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Adno</th><th>Name</th><th>Address</th><th>Operations</th>
+        </tr>
+        <tr th:each="s : ${students}">
+            <td th:text="${s.adno}"></td>
+            <td th:text="${s.name}"></td>
+            <td th:text="${s.address}"></td>
+            <td>
+                <a th:href="@{/update-page(adno=${s.adno})}">Edit</a> | 
+                <a th:href="@{/delete(adno=${s.adno})}">Delete</a>
+            </td>
+        </tr>
+    </table>
+    <br>
+    <a href="/add-page">Add Another</a> | <a href="/">Main Menu</a>
+</body>
+</html>

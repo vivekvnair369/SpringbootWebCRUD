@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+    <h2>Tab: Update Details</h2>
+    <form action="/update">
+        Adno (ID): <input type="number" name="adno" th:value="${student.adno}" readonly><br>
+        Name: <input type="text" name="name" th:value="${student.name}"><br>
+        Address: <input type="text" name="address" th:value="${student.address}"><br><br>
+        <button type="submit">Save Changes</button>
+    </form>
+</body>
+</html>
